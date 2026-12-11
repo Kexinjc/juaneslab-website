@@ -4,7 +4,7 @@ title: 'Maria Boix Canet'
 first_name: 'Maria'
 last_name: 'Boix Canet'
 
-weight: 5
+weight: 13
 
 superuser: false
 
@@ -23,5 +23,5 @@ email: ''
 highlight_name: false
 
 user_groups:
-  - Former Members
+  - Other Alumni
 ---

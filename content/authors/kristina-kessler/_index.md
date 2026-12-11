@@ -8,7 +8,7 @@ weight: 12
 
 superuser: false
 
-role: 'Master’s Thesis Student (TFM)'
+role: 'Master’s Student, Germany'
 
 organizations:
   - name: Juanes Lab, CIPF
@@ -23,5 +23,5 @@ email: ''
 highlight_name: false
 
 user_groups:
-  - Former Members
+  - Master's Alumni
 ---

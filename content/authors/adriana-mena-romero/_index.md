@@ -4,7 +4,7 @@ title: 'Adriana Mena Romero'
 first_name: 'Adriana'
 last_name: 'Mena Romero'
 
-weight: 13
+weight: 1
 
 superuser: false
 
@@ -23,5 +23,5 @@ email: ''
 highlight_name: false
 
 user_groups:
-  - Former Members
+  - Other Alumni
 ---

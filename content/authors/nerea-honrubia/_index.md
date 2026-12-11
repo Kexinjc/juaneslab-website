@@ -4,7 +4,7 @@ title: 'Nerea Honrubia'
 first_name: 'Nerea'
 last_name: 'Honrubia'
 
-weight: 10
+weight: 6
 
 superuser: false
 
@@ -23,5 +23,5 @@ email: ''
 highlight_name: false
 
 user_groups:
-  - Former Members
+  - Other Alumni
 ---

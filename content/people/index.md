@@ -15,11 +15,27 @@ sections:
           - Researchers
           - PhD Students
           - Students
-          - Former Members
       sort_by: Weight
       sort_ascending: true
     design:
       show_interests: false
       show_role: true
       show_social: true
+
+  - block: people
+    id: former-members
+    content:
+      title: Former Members
+      subtitle: Where our alumni are now
+      # Alumni groups. Put the new position/country in each person's `role`.
+      user_groups:
+          - PhD Alumni
+          - Master's Alumni
+          - Other Alumni
+      sort_by: Weight
+      sort_ascending: true
+    design:
+      show_interests: false
+      show_role: true
+      show_social: false
 ---

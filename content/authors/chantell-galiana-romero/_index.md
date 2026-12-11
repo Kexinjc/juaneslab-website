@@ -4,7 +4,7 @@ title: 'Chantell Galiana Romero'
 first_name: 'Chantell'
 last_name: 'Galiana Romero'
 
-weight: 8
+weight: 11
 
 superuser: false
 
@@ -23,5 +23,5 @@ email: ''
 highlight_name: false
 
 user_groups:
-  - Former Members
+  - Other Alumni
 ---

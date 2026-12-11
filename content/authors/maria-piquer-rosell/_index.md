@@ -4,7 +4,7 @@ title: 'María Piquer Rosell'
 first_name: 'María'
 last_name: 'Piquer Rosell'
 
-weight: 16
+weight: 14
 
 superuser: false
 
@@ -23,5 +23,5 @@ email: ''
 highlight_name: false
 
 user_groups:
-  - Former Members
+  - Other Alumni
 ---

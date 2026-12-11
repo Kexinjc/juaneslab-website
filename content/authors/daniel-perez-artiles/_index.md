@@ -4,7 +4,7 @@ title: 'Daniel Pérez Artiles'
 first_name: 'Daniel'
 last_name: 'Pérez Artiles'
 
-weight: 14
+weight: 8
 
 superuser: false
 
@@ -23,5 +23,5 @@ email: ''
 highlight_name: false
 
 user_groups:
-  - Former Members
+  - Other Alumni
 ---

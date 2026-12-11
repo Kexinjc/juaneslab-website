@@ -4,7 +4,7 @@ title: 'Judith Carpintero Basalo'
 first_name: 'Judith'
 last_name: 'Carpintero Basalo'
 
-weight: 6
+weight: 10
 
 superuser: false
 
@@ -23,5 +23,5 @@ email: ''
 highlight_name: false
 
 user_groups:
-  - Former Members
+  - Other Alumni
 ---

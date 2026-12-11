@@ -4,7 +4,7 @@ title: 'Manuel Sánchez Robles'
 first_name: 'Manuel'
 last_name: 'Sánchez Robles'
 
-weight: 19
+weight: 15
 
 superuser: false
 
@@ -23,5 +23,5 @@ email: ''
 highlight_name: false
 
 user_groups:
-  - Former Members
+  - Other Alumni
 ---

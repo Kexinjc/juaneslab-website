@@ -4,7 +4,7 @@ title: 'Mencía Santamaria Maíques'
 first_name: 'Mencía'
 last_name: 'Santamaria Maíques'
 
-weight: 20
+weight: 16
 
 superuser: false
 
@@ -23,5 +23,5 @@ email: ''
 highlight_name: false
 
 user_groups:
-  - Former Members
+  - Other Alumni
 ---

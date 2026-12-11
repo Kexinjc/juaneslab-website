@@ -4,7 +4,7 @@ title: 'Belén Hernández'
 first_name: 'Belén'
 last_name: 'Hernández'
 
-weight: 9
+weight: 5
 
 superuser: false
 
@@ -23,5 +23,5 @@ email: ''
 highlight_name: false
 
 user_groups:
-  - Former Members
+  - Other Alumni
 ---
