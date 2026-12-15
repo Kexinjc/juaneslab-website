@@ -744,3 +744,321 @@ ul.jl-news-items li a:hover {
 .jl-team-photo-caption {
   transform: translateY(40px);
 }
+// ---- Services ----
+.jl-svc-lead {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  line-height: 1.65;
+  opacity: 0.85;
+}
+.jl-svc-num {
+  display: block;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--jl-gold-dark);
+}
+
+// Overview strip with jump links
+.jl-svc-overview {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2.5rem;
+  text-align: left;
+}
+.jl-svc-overview a {
+  display: block;
+  padding: 1.1rem 1.2rem;
+  background: var(--jl-cream);
+  border: 1px solid rgba(0, 0, 0, 0.07);
+  border-radius: 12px;
+  color: inherit;
+  text-decoration: none !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.jl-svc-overview a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.08);
+  border-color: var(--jl-gold);
+}
+.jl-svc-overview strong {
+  display: block;
+  margin: 0.35rem 0 0.25rem;
+  font-size: 1rem;
+}
+.jl-svc-overview a > span:last-child {
+  display: block;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  opacity: 0.7;
+}
+
+// One service = text + media
+.jl-svc {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 3rem;
+  align-items: center;
+  padding: 3.5rem 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  text-align: left;
+  scroll-margin-top: 80px;
+}
+.jl-svc:first-child {
+  border-top: 0;
+}
+.jl-svc--reverse .jl-svc-copy {
+  order: 2;
+}
+.jl-svc h2 {
+  margin: 0.3rem 0 0.8rem;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+.jl-svc-tags {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.jl-svc-tags li {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(201, 162, 39, 0.14);
+  color: var(--jl-gold-dark);
+}
+.jl-svc-intro {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 1.4rem;
+}
+.jl-svc-assays {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+.jl-svc-assays li {
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  border-left: 3px solid var(--jl-gold);
+  border-radius: 8px;
+  padding: 0.75rem 0.95rem;
+}
+.jl-svc-assays strong {
+  display: block;
+  font-size: 0.95rem;
+  margin-bottom: 0.15rem;
+}
+.jl-svc-assays span {
+  display: block;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  opacity: 0.78;
+}
+
+// Media panel
+.jl-svc-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.jl-svc-media figure {
+  margin: 0;
+}
+.jl-svc-media img {
+  max-width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+}
+.jl-svc-media img.jl-svc-img-round {
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+.jl-svc-media img.jl-svc-img-blend {
+  mix-blend-mode: multiply;
+}
+.jl-svc-media figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.8rem;
+  opacity: 0.65;
+}
+.jl-svc-media--pair {
+  gap: 1rem;
+  align-items: flex-end;
+}
+.jl-svc-media--pair video {
+  display: block;
+  max-width: 100%;
+  max-height: 400px;
+  border-radius: 10px;
+  background: #000;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+// How it works
+.jl-svc-steps {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+.jl-svc-steps h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1.8rem;
+}
+.jl-svc-steps ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+.jl-svc-steps li > strong {
+  display: block;
+  margin: 0.8rem 0 0.3rem;
+  font-size: 1.05rem;
+}
+.jl-svc-steps li > span:last-child {
+  display: block;
+  font-size: 0.92rem;
+  opacity: 0.75;
+  line-height: 1.5;
+}
+.jl-svc-step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 50%;
+  border: 2px solid var(--jl-gold);
+  color: var(--jl-gold-dark);
+  font-weight: 700;
+}
+
+@media (max-width: 991px) {
+  .jl-svc-overview {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .jl-svc {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+    padding: 2.5rem 0;
+  }
+  .jl-svc--reverse .jl-svc-copy {
+    order: 0;
+  }
+  .jl-svc-media {
+    min-height: 0;
+  }
+}
+@media (max-width: 575px) {
+  .jl-svc-assays,
+  .jl-svc-steps ol {
+    grid-template-columns: 1fr;
+  }
+  .jl-svc-overview {
+    gap: 0.6rem;
+  }
+  .jl-svc-overview a {
+    padding: 0.85rem 0.9rem;
+  }
+  .jl-svc h2 {
+    font-size: 1.45rem;
+  }
+  .jl-svc-media--pair video {
+    max-height: 300px;
+  }
+}
+.jl-service-cta {
+  text-align: center;
+  background: var(--jl-black);
+  color: #fff;
+  border-radius: 14px;
+  padding: 2.5rem 1.5rem;
+}
+.jl-service-cta h3 {
+  color: #fff;
+  margin-top: 0;
+}
+.jl-service-cta p {
+  opacity: 0.8;
+  margin-bottom: 1.4rem;
+}
+.jl-service-cta a.jl-btn {
+  margin: 0.3rem;
+}
+.jl-service-cta a.jl-btn-primary {
+  background: var(--jl-gold);
+  color: var(--jl-black) !important;
+}
+.jl-service-cta a.jl-btn-ghost {
+  color: #fff !important;
+  border-color: #fff;
+}
+.jl-service-cta a.jl-btn-ghost:hover {
+  background: #fff;
+  color: var(--jl-black) !important;
+}
+.jl-svc-media--resp {
+  align-items: center;
+}
+.jl-svc-media--resp .jl-svc-fig-wide {
+  flex: 1 1 52%;
+  min-width: 0;
+}
+.jl-svc-media--resp .jl-svc-fig-narrow {
+  flex: 0 1 46%;
+  min-width: 0;
+}
+.jl-svc-media--resp img {
+  width: 100%;
+  max-height: 460px;
+}
+@media (max-width: 575px) {
+  .jl-svc-media--resp {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .jl-svc-media--resp .jl-svc-fig-wide,
+  .jl-svc-media--resp .jl-svc-fig-narrow {
+    flex: none;
+    width: 100%;
+  }
+  .jl-svc-media--resp .jl-svc-fig-narrow img {
+    width: auto;
+    max-width: 75%;
+    max-height: 420px;
+    display: block;
+    margin: 0 auto;
+  }
+}
+
+// Fixed-cell imaging: four example images in a 2 x 2 grid
+.jl-svc-circles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem 1.25rem;
+}
+.jl-svc-circles figure {
+  text-align: center;
+}
+.jl-svc-circles img {
+  display: block;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 230px;
+  aspect-ratio: 1;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.18));
+}

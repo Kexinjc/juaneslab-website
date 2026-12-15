@@ -50,9 +50,9 @@ sections:
 
         <div class="jl-news-month">December</div>
         <ul class="jl-news-items">
+        <li>Our lab is at the <a href="https://cytoskeleton.wixsite.com/londoncellmotility" target="_blank" rel="noopener">UK Cell Motility Club Symposium 2026</a> at King's College London (KCL) on 17th December, presenting our work "Disruption of the actin-integrin axis compromises cell migration in early-onset colorectal cancer (EO-CRC)".</li>
         <li>We said a heartfelt goodbye to Rabe'ah, who is wrapping up her time in the lab after successfully completing her PhD. Thank you for these years of hard work and good company, Rabe'ah. We wish you every success in what comes next!</li>
-        <li>The lab is closing the year at full speed, busy with manuscript submissions and new grant and fellowship applications. Exciting news is coming soon, so stay tuned!</li>
-        <li>Happy holidays and all the best for 2027 from everyone at the Juanes Lab!</li>
+        <li>The lab is closing the year at full speed, busy with manuscript submissions and new grant and fellowship applications. Exciting news is coming soon, so stay tuned! Happy holidays and all the best for 2027 from everyone at the Juanes Lab!</li>
         </ul>
 
         <div class="jl-news-month">November</div>
